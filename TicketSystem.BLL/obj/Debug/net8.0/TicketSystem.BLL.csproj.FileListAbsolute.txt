@@ -1,0 +1,15 @@
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.BLL\bin\Debug\net8.0\TicketSystem.BLL.deps.json
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.BLL\bin\Debug\net8.0\TicketSystem.BLL.dll
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.BLL\bin\Debug\net8.0\TicketSystem.BLL.pdb
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.BLL\bin\Debug\net8.0\TicketSystem.DAL.dll
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.BLL\bin\Debug\net8.0\TicketSystem.DAL.pdb
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.BLL\obj\Debug\net8.0\TicketSystem.BLL.csproj.AssemblyReference.cache
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.BLL\obj\Debug\net8.0\TicketSystem.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.BLL\obj\Debug\net8.0\TicketSystem.BLL.AssemblyInfoInputs.cache
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.BLL\obj\Debug\net8.0\TicketSystem.BLL.AssemblyInfo.cs
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.BLL\obj\Debug\net8.0\TicketSystem.BLL.csproj.CoreCompileInputs.cache
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.BLL\obj\Debug\net8.0\TicketSy.F4A80133.Up2Date
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.BLL\obj\Debug\net8.0\TicketSystem.BLL.dll
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.BLL\obj\Debug\net8.0\refint\TicketSystem.BLL.dll
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.BLL\obj\Debug\net8.0\TicketSystem.BLL.pdb
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.BLL\obj\Debug\net8.0\ref\TicketSystem.BLL.dll

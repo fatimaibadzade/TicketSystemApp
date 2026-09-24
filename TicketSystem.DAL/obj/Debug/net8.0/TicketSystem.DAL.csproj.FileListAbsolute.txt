@@ -1,0 +1,14 @@
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.DAL\bin\Debug\net8.0\TicketSystem.DAL.deps.json
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.DAL\bin\Debug\net8.0\TicketSystem.DAL.runtimeconfig.json
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.DAL\bin\Debug\net8.0\TicketSystem.DAL.dll
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.DAL\bin\Debug\net8.0\TicketSystem.DAL.pdb
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.DAL\obj\Debug\net8.0\TicketSystem.DAL.csproj.AssemblyReference.cache
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.DAL\obj\Debug\net8.0\TicketSystem.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.DAL\obj\Debug\net8.0\TicketSystem.DAL.AssemblyInfoInputs.cache
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.DAL\obj\Debug\net8.0\TicketSystem.DAL.AssemblyInfo.cs
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.DAL\obj\Debug\net8.0\TicketSystem.DAL.csproj.CoreCompileInputs.cache
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.DAL\obj\Debug\net8.0\TicketSystem.DAL.dll
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.DAL\obj\Debug\net8.0\refint\TicketSystem.DAL.dll
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.DAL\obj\Debug\net8.0\TicketSystem.DAL.pdb
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.DAL\obj\Debug\net8.0\TicketSystem.DAL.genruntimeconfig.cache
+C:\Users\fatimaeibad\source\repos\TicketSystem\TicketSystem.DAL\obj\Debug\net8.0\ref\TicketSystem.DAL.dll
